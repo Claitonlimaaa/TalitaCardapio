@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Cardápio de Páscoa</title>
+</head>
+<body>
+
+<header>
+  <img class="logo" src="foto/logo .jpeg" alt="se">
+  <h1>🐰 Cardápio de Páscoa</h1>
+  <p>Escolha seu sabor e peça agora!</p>
+</header>
+
+<section class="container">
+
+  <!-- CARD 1 -->
+  <div class="card">
+    <img src="foto/card-1.jpeg">
+    <div class="card-content">
+      <h2>Ovo Tradicional</h2>
+
+      <select id="sabor1">
+        <option>Ninho com morango</option>
+        <option>Ninho com uva</option>
+        <option>Maracujá</option>
+        <option>Bombom de uva</option>
+      </select>
+
+      <select id="tamanho1">
+        <option>150g - R$60,00</option>
+        <option>250g - R$75,00</option>
+        <option>350g - R$90,00</option>
+      </select>
+
+      <button onclick="pedir('Ovo Tradicional','sabor1','tamanho1')">
+        Pedir no WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="card">
+    <img src="foto/card-2.jpeg">
+    <div class="card-content">
+      <h2>Ferrero Rocher com Ninho e Nutella</h2>
+
+      <select id="tamanho2">
+        <option>150g - R$65,00</option>
+        <option>250g - R$80,00</option>
+        <option>350g - R$95,00</option>
+      </select>
+
+      <button onclick="pedir('Ferrero Rocher','tamanho2','')">
+        Pedir no WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="card">
+    <img src="foto/card-3.jpeg">
+    <div class="card-content">
+      <h2>Brigadeiro Gourmet com M&M</h2>
+
+      <select id="tamanho3">
+        <option>150g - R$70,00</option>
+        <option>250g - R$80,00</option>
+        <option>350g - R$90,00</option>
+      </select>
+
+      <button onclick="pedir('Brigadeiro M&M','tamanho3','')">
+        Pedir no WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- CARD 4 -->
+  <div class="card">
+    <img src="foto/card-4.jpeg">
+    <div class="card-content">
+      <h2>Kit Confeiteiro</h2>
+
+      <select id="sabor4">
+        <option>Casa de chocolate + recheio</option>
+        <option>Tubete + caixa presente + brinde</option>
+      </select>
+
+      <select id="tamanho4">
+        <option>R$75,00</option>
+      </select>
+
+      <button onclick="pedir('Kit Confeiteiro','sabor4','tamanho4')">
+        Pedir no WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- CARD 5 -->
+  <div class="card">
+    <img src="foto/card-5.jpeg">
+    <div class="card-content">
+      <h2>Mini Ovos (4 unidades)</h2>
+
+      <select id="sabor5">
+        <option>Prestígio</option>
+        <option>Brigadeiro com morango</option>
+        <option>Oreo</option>
+        <option>Ninho com Nutella</option>
+      </select>
+
+      <select id="tamanho5">
+        <option>50g - R$50,00</option>
+      </select>
+
+      <button onclick="pedir('Mini Ovos 4un','sabor5','tamanho5')">
+        Pedir no WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- CARD 6 -->
+  <div class="card">
+    <img src="foto/card-6.jpeg">
+    <div class="card-content">
+      <h2>Mini Ovos (2 unidades)</h2>
+
+      <select id="sabor6">
+        <option>Prestígio</option>
+        <option>Brigadeiro com morango</option>
+        <option>Oreo</option>
+        <option>Ninho com Nutella</option>
+      </select>
+
+      <select id="tamanho6">
+        <option>50g - R$30,00</option>
+      </select>
+
+      <button onclick="pedir('Mini Ovos 2un','sabor6','tamanho6')">
+        Pedir no WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- CARD 7 -->
+  <div class="card">
+    <img src="foto/card-7.jpeg">
+    <div class="card-content">
+      <h2>Mini Ovo Trufado</h2>
+
+      <select id="sabor7">
+        <option>Brigadeiro 50% cacau</option>
+        <option>Brigadeiro de Ninho</option>
+      </select>
+
+      <select id="tamanho7">
+        <option>50g - R$15,00</option>
+      </select>
+
+      <button onclick="pedir('Mini Ovo Trufado','sabor7','tamanho7')">
+        Pedir no WhatsApp
+      </button>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 - Faça sua encomenda pelo WhatsApp</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
